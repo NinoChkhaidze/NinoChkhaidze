@@ -1,4 +1,4 @@
-Hi, I'm Nino (Nintsi) Chkhaidze.
+Hi, I'm Nino (Nintsi) Chkhaidze!
 
 * **Education:** I'm a Computer Science student at the **New Jersey Institute of Technology (NJIT) Honors College**, graduating in 2029.
 * **Research:** I'm conducting research on **self-supervised learning** in the Murphy Lab at NJIT, investigating how neural networks develop visual representations without relying on labeled data. My research focuses on **contrastive learning**, building on Google Research's paper A Simple Framework for Contrastive Learning of Visual Representations ([SimCLR](https://arxiv.org/abs/2002.05709)) using **PyTorch**. Presented findings at NJIT's 2026 Honors Summer Research Institute (HSRI) Symposium.
