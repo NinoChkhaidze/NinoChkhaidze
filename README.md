@@ -5,4 +5,10 @@ Hi, I'm Nino (Nintsi) Chkhaidze!
 * **Competitive Programming:** I've been passionate about competitive programming since 2018 and have solved **over 2,900 problems** on [Codeforces](https://codeforces.com/profile/NintsiChkhaidze), primarily using **C++**. I've also earned **two silver medals and one bronze medal** at the European Girls' Olympiad in Informatics ([EGOI](https://stats.egoi.org/people/339/)).
 * **Teaching & Mentorship:** I'm currently a **Teaching Assistant for CS 100** at NJIT, helping students develop their programming skills in **Python**. Previously, I mentored **over 50 students** in **C++**, preparing them for international programming olympiads.
 
+
+**Languages:** C++, Python, Java, JavaScript, TypeScript, SQL
+**Technologies:** PyTorch, NumPy, React, Node.js, Express.js, MongoDB, Git
+**Skills:** Algorithms and data structures, machine learning, full-stack development
+
+
 Connect with me on [LinkedIn](https://www.linkedin.com/in/nintsi-chkhaidze)!
